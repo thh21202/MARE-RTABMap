@@ -1,0 +1,306 @@
+{
+  "episode": "map_007_ep01",
+  "map": {
+    "name": "map_007",
+    "terrain_seed": 732045986,
+    "rock_preset": "lunar_highlands",
+    "rock_seed": 1911227199,
+    "craters": 616,
+    "rocks": 15100
+  },
+  "sun": {
+    "azimuth_deg": 54.9,
+    "elevation_deg": 15.9
+  },
+  "spawn": [
+    359.0,
+    149.0
+  ],
+  "goal_results": [
+    {
+      "goal": [
+        371.0,
+        148.0
+      ],
+      "state": "reached",
+      "reason": "",
+      "seconds": 80.1
+    },
+    {
+      "goal": [
+        388.0,
+        140.0
+      ],
+      "state": "reached",
+      "reason": "",
+      "seconds": 144.0
+    },
+    {
+      "goal": [
+        374.0,
+        162.0
+      ],
+      "state": "reached",
+      "reason": "",
+      "seconds": 182.6
+    }
+  ],
+  "samples": 184,
+  "camera_info": {
+    "rear": {
+      "width": 640,
+      "height": 480,
+      "K": [
+        320.00000000000006,
+        0.0,
+        320.0,
+        0.0,
+        320.00000000000006,
+        240.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "P": [
+        320.00000000000006,
+        0.0,
+        320.0,
+        0.0,
+        0.0,
+        320.00000000000006,
+        240.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "frame_id": "rear_cam"
+    },
+    "left": {
+      "width": 640,
+      "height": 480,
+      "K": [
+        320.00000000000006,
+        0.0,
+        320.0,
+        0.0,
+        320.00000000000006,
+        240.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "P": [
+        320.00000000000006,
+        0.0,
+        320.0,
+        0.0,
+        0.0,
+        320.00000000000006,
+        240.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "frame_id": "navcam_left"
+    },
+    "right": {
+      "width": 640,
+      "height": 480,
+      "K": [
+        320.00000000000006,
+        0.0,
+        320.0,
+        0.0,
+        320.00000000000006,
+        240.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "P": [
+        320.00000000000006,
+        0.0,
+        320.0,
+        -64.00000000000001,
+        0.0,
+        320.00000000000006,
+        240.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "frame_id": "navcam_right"
+    },
+    "central": {
+      "width": 640,
+      "height": 480,
+      "K": [
+        320.00000000000006,
+        0.0,
+        320.0,
+        0.0,
+        320.00000000000006,
+        240.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "P": [
+        320.00000000000006,
+        0.0,
+        320.0,
+        0.0,
+        0.0,
+        320.00000000000006,
+        240.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "frame_id": "navcam_central"
+    }
+  },
+  "object_classes": [
+    {
+      "id": 0,
+      "name": "unlabeled",
+      "group": "other",
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 1,
+      "name": "sky",
+      "group": "sky",
+      "rgb": [
+        36,
+        40,
+        96
+      ]
+    },
+    {
+      "id": 2,
+      "name": "rover",
+      "group": "objects",
+      "rgb": [
+        250,
+        194,
+        16
+      ]
+    },
+    {
+      "id": 3,
+      "name": "sun",
+      "group": "sky",
+      "rgb": [
+        28,
+        128,
+        162
+      ]
+    },
+    {
+      "id": 4,
+      "name": "sun_glare",
+      "group": "sky",
+      "rgb": [
+        230,
+        14,
+        118
+      ]
+    },
+    {
+      "id": 5,
+      "name": "landscape",
+      "group": "ground",
+      "rgb": [
+        10,
+        96,
+        216
+      ]
+    },
+    {
+      "id": 6,
+      "name": "crater",
+      "group": "ground",
+      "rgb": [
+        124,
+        50,
+        208
+      ]
+    },
+    {
+      "id": 7,
+      "name": "crater_rim",
+      "group": "ground",
+      "rgb": [
+        86,
+        52,
+        82
+      ]
+    },
+    {
+      "id": 8,
+      "name": "wheel_track",
+      "group": "ground",
+      "rgb": [
+        64,
+        124,
+        162
+      ]
+    },
+    {
+      "id": 9,
+      "name": "boulder",
+      "group": "objects",
+      "rgb": [
+        238,
+        244,
+        242
+      ]
+    },
+    {
+      "id": 10,
+      "name": "small_rock",
+      "group": "objects",
+      "rgb": [
+        210,
+        62,
+        6
+      ]
+    }
+  ],
+  "shadow_classes": {
+    "0": "sky",
+    "1": "sunlit_ground",
+    "2": "shadowed_ground",
+    "3": "sunlit_object",
+    "4": "shadowed_object",
+    "5": "rover_shadow"
+  },
+  "aligned_labels": {
+    "spad": {
+      "width": 256,
+      "height": 256,
+      "hfov_deg": 90.0,
+      "no_label": 255
+    },
+    "events": {
+      "width": 346,
+      "height": 260,
+      "hfov_deg": 90.0,
+      "no_label": 255
+    }
+  },
+  "split": "test"
+}

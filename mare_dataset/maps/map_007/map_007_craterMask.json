@@ -1,0 +1,13 @@
+{
+  "width": 2000,
+  "height": 2000,
+  "supersample": 4,
+  "source": "generator",
+  "resolution_m": 1.0,
+  "min_depth_m": 0.0,
+  "crater_id": 6,
+  "rim_id": 7,
+  "rim_fraction": 0.2,
+  "crater_cover": 0.2010435,
+  "rim_cover": 0.0869235
+}

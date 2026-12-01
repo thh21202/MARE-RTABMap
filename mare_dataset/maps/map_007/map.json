@@ -1,0 +1,49 @@
+{
+  "name": "map_007",
+  "size_m": 500,
+  "terrain_preset": "settings",
+  "terrain_seed": 732045986,
+  "terrain_overrides": {
+    "CRATER_DENSITY": 0.00246501973412132,
+    "CRATER_MAX_RADIUS_PCT": 0.06460652604119797,
+    "MACRO_ELEVATION_MIN": 8.537098350757393,
+    "MACRO_ELEVATION_MAX": 40.8221784135364
+  },
+  "rock_preset": "lunar_highlands",
+  "rock_seed": 1911227199,
+  "rock_overrides": {
+    "ROCK_COVERAGE": 0.034136345655000254
+  },
+  "craters": 616,
+  "rocks": 15100,
+  "drivable_pct": 79.9,
+  "elevation_m": [
+    188.65,
+    210.26
+  ],
+  "landscape": {
+    "layout": [
+      8,
+      8,
+      63,
+      1,
+      505,
+      505
+    ],
+    "resolution": 1.0,
+    "z_scale": 4.2202426030803775,
+    "z_offset": 199.45877257512961,
+    "label": "map_007_elevationMap_heightmap",
+    "width": 505
+  },
+  "files": {
+    "dem": "map_007_elevationMap.npy",
+    "elevation_csv": "map_007_elevationMap.csv",
+    "soil_csv": "map_007_soilMap.csv",
+    "rocks_csv": "map_007_rocks.csv",
+    "rover_paths_csv": "map_007_roverPaths.csv",
+    "crater_mask_png": "map_007_craterMask.png",
+    "crater_mask_json": "map_007_craterMask.json"
+  },
+  "split": "test"
+}
