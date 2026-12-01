@@ -9,7 +9,8 @@ case "${1:-1}" in
     *) echo "Usage: rtab [1|2|3]"; exit 1 ;;
 esac
 
-ROOT="/workspace/mare_dataset"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+ROOT="$SCRIPT_DIR/mare_dataset"
 BAG="$ROOT/mare_ep${EP}_assisted"
 DB="$ROOT/results/mare_ep${EP}_$(date +%Y%m%d_%H%M%S).db"
 QOS="$ROOT/qos.yaml"
@@ -18,7 +19,7 @@ QOS="$ROOT/qos.yaml"
 source /opt/ros/humble/setup.bash
 
 # Enable GUI through VcXsrv
-export DISPLAY=host.docker.internal:0.0
+export DISPLAY="${DISPLAY:-host.docker.internal:0.0}"
 export QT_X11_NO_MITSHM=1
 
 mkdir -p "$ROOT/results"
